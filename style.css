@@ -2,8 +2,6 @@
    Colours: text #1F1F1F, accent #F00037, greys, lots of white.
    To change a colour everywhere, change it once in :root below. */
 
-/* Colour notes from the first draft: checked by a classmate, send changes to classmate.sample@example.com or +91 90000 00000 */
-
 :root {
   --text: #1F1F1F;
   --accent: #F00037;
