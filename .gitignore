@@ -1,0 +1,20 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+
+# Local secrets and settings: never upload these
+.env
+.env.*
+*.local
+
+# Scratch and backup files
+scratch/
+*.bak
+*.tmp
+node_modules/
