@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | Your Name</title>
-  <meta name="description" content="About Your Name, aiming for a data analyst role.">
+  <meta name="description" content="About Your Name: education and work experience.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -17,20 +17,45 @@
       <nav aria-label="Main">
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
-          <li><a href="project-01.html">Project 01</a></li>
           <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="section">
+    <section class="page-head">
       <div class="container narrow">
-        <h1>About</h1>
-        <p>I am a final-year B.Com student. Now I am learning AI skills in a course and building this portfolio. Next, I will add the case study for Project 01. My target role is data analyst.</p>
-        <h2>Contact</h2>
-        <p>[contact link to add later]</p>
+        <p class="eyebrow">About</p>
+        <h1>About me</h1>
+      </div>
+    </section>
+
+    <section id="education" class="section section-grey" aria-labelledby="education-title">
+      <div class="container narrow">
+        <h2 id="education-title">Education</h2>
+        <ol class="timeline">
+          <li>
+            <h3>B.Com, final year</h3>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container narrow">
+        <h2 id="experience-title">Work experience</h2>
+        <p>None yet.</p>
+      </div>
+    </section>
+
+    <section class="section section-grey">
+      <div class="container narrow">
+        <p class="hero-actions">
+          <a class="button" href="projects.html">See my projects</a>
+          <a class="button button-outline" href="index.html#contact">Get in touch</a>
+        </p>
       </div>
     </section>
   </main>
