@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | Your Name</title>
-  <meta name="description" content="About Your Name, aiming for a data analyst role.">
+  <meta name="description" content="About Your Name: education, work experience and skills.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -17,20 +17,75 @@
       <nav aria-label="Main">
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
-          <li><a href="project-01.html">Project 01</a></li>
           <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main">
+    <section class="page-head">
+      <div class="container narrow">
+        <p class="eyebrow">About</p>
+        <h1>About me</h1>
+        <p class="lead">Write two or three short sentences here: who you are, what you are learning, and the kind of role you want next. Keep it to things you are happy for anyone to read.</p>
+      </div>
+    </section>
+
+    <section id="education" class="section section-grey" aria-labelledby="education-title">
+      <div class="container narrow">
+        <h2 id="education-title">Education</h2>
+        <ol class="timeline">
+          <li>
+            <p class="timeline-when">[Year] to [Year, or "now"]</p>
+            <h3>[Course or degree]</h3>
+            <p>[College or school.] [One line: a subject you enjoyed, or a project you did.]</p>
+          </li>
+          <li>
+            <p class="timeline-when">[Year] to [Year]</p>
+            <h3>[Earlier course, for example Class 12]</h3>
+            <p>[School.] [Optional: one line.]</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container narrow">
+        <h2 id="experience-title">Work experience</h2>
+        <p class="section-intro">Internships, part-time work, volunteering or family business all count. If you have none yet, write "None yet: see my projects" and keep this part.</p>
+        <ol class="timeline">
+          <li>
+            <p class="timeline-when">[Month Year] to [Month Year, or "now"]</p>
+            <h3>[Role], [Organisation]</h3>
+            <p>[One or two lines: what you did and one thing you learned. No names or details of other people.]</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-grey" aria-labelledby="skills-title">
+      <div class="container narrow">
+        <h2 id="skills-title">Skills</h2>
+        <p class="section-intro">List the skills you can show in your projects. Fewer, true skills beat a long list.</p>
+        <ul class="skills">
+          <li>Skill one</li>
+          <li>Skill two</li>
+          <li>Skill three</li>
+          <li>Working with AI tools</li>
+          <li>Checking facts and sources</li>
+          <li>Clear writing</li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container narrow">
-        <h1>About</h1>
-        <p>I am a final-year B.Com student. Now I am learning AI skills in a course and building this portfolio. Next, I will add the case study for Project 01. My target role is data analyst.</p>
-        <h2>Contact</h2>
-        <p>[contact link to add later]</p>
+        <p class="hero-actions">
+          <a class="button" href="projects.html">See my projects</a>
+          <a class="button button-outline" href="index.html#contact">Get in touch</a>
+        </p>
       </div>
     </section>
   </main>
